@@ -1,0 +1,19 @@
+[package]
+name = "startklar/glide-for-eggs"
+description = "Glide For Eggs game systems and UI"
+version = "0.1.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+
+[dependencies]
+Charm = "littensy/charm@0.11.0"
+Ripple = "littensy/ripple@0.10.2"
+Janitor = "howmanysmall/janitor@1.18.3"
+GoodSignal = "stravant/goodsignal@0.3.1"
+ByteNet = "elitriare/bytenet-max@^0.2.7"
+
+[server-dependencies]
+profilestorev2 = "coffilhg/profilestorev2@2.0.3"
+
+[dev-dependencies]
+TestEZ = "roblox/testez@0.4.1"

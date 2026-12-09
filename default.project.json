@@ -1,0 +1,66 @@
+{
+	"name": "GlideForEggs",
+	"tree": {
+		"$className": "DataModel",
+		"ReplicatedFirst": {
+			"$ignoreUnknownInstances": true,
+			"$path": "src/replicatedFirst"
+		},
+		"ReplicatedStorage": {
+			"$ignoreUnknownInstances": true,
+			"Shared": {
+				"$className": "Folder",
+				"$ignoreUnknownInstances": true,
+				"$path": "src/shared"
+			},
+			"Packages": {
+				"$path": "Packages"
+			},
+			"DevPackages": {
+				"$path": "DevPackages"
+			}
+		},
+		"ServerScriptService": {
+			"$ignoreUnknownInstances": true,
+			"Server": {
+				"$path": "src/server"
+			},
+			"ServerPackages": {
+				"$path": "ServerPackages"
+			}
+		},
+		"StarterPlayer": {
+			"StarterPlayerScripts": {
+				"$ignoreUnknownInstances": true,
+				"Client": {
+					"$path": "src/client"
+				}
+			},
+			"StarterCharacterScripts": {
+				"$ignoreUnknownInstances": true,
+				"Character": {
+					"$path": "src/character"
+				}
+			}
+		},
+		"StarterGui": {
+			"$ignoreUnknownInstances": true,
+			"GuiScripts": {
+				"$className": "ScreenGui",
+				"$properties": {
+					"ResetOnSpawn": false
+				},
+				"$path": "src/gui"
+			}
+		},
+		"Workspace": {
+			"$ignoreUnknownInstances": true
+		},
+		"SoundService": {
+			"$ignoreUnknownInstances": true,
+			"$properties": {
+				"RespectFilteringEnabled": true
+			}
+		}
+	}
+}
